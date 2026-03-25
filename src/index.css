@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+body{
+    font-family: "poppins", sans-serif;
+    background: black;
+}
+
+h1,h2{
+    font-family:"Roboto", sans-serif;
+}
+
+@layer utilities{
+    .gradient{
+        background: linear-gradient(-45deg, #302b63, #046d53, #0aa5a0);
+    }
+}
